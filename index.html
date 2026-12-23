@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jedidiah Foundation | God’s love in action</title>
+<meta name="description" content="Jedidiah Foundation empowers communities in Uganda to create safe spaces and sustainable livelihoods for children: schools, safe homes, clean water and women’s businesses. Kasangati, Wakiso District.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!--
+  IMAGES  (all inside the /images folder, write the name WITHOUT an extension)
+  logo ........ images/logo.png (header)
+  hero ........ hero-1 … hero-4          team ........ founder, cofounder-1, cofounder-2
+  schools ..... stable-schools-art       girls ....... girl-profile (square)
+  shelter ..... shelter-1 … shelter-3    climate ..... climate-1 … climate-3
+  women ....... women-1, women-2         gallery ..... community-1 … community-6
+  script.js tries .jpg .jpeg .png .webp (and upper-case). Boxes resize to each photo's
+  own shape, and clicking a photo opens the pop-out viewer. Missing files are listed in
+  the browser console (F12).
+-->
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap nav">
+    <a href="#home" class="brand">
+      <img src="assets/icons/jdf_logo.png" alt="Jedidiah Foundation logo">
+      <span class="brand-text">Jedidiah Foundation<small>God’s love in action</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu">
+      <a href="#about">Our story</a>
+      <a href="#team">Team</a>
+      <a href="#approach">How we work</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#involved">Get involved</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-orange btn-sm" data-subject="Making a donation">Give</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO SLIDESHOW (data-slider = ms per slide) ============ -->
+<section class="hero" id="home" data-slider="6500">
+  <div class="slides">
+    <!-- Any photo shape works. Add or remove .slide blocks freely. -->
+    <div class="slide ph on" data-cap="Family under JDF Support"><img data-img="assets/img/family-aid-1.jpeg" alt="Family under JDF Support"></div>
+    <div class="slide ph" style="--a:#7a1d2b;--b:#e5383b" data-cap="Children at JDF Luanch"><img data-img="assets/img/Daycare/launch-(7).jpeg" alt="Children at JDF Luanch"></div>
+    <div class="slide ph" style="--a:#0a2a6b;--b:#ff7a1a" data-cap="Safe water for our community"><img data-img="assets/img/clean-water-2.JPG" alt="Safe water for our community"></div>
+    <div class="slide ph" style="--a:#7a1d2b;--b:#e5383b" data-cap="Commununity"><img data-img="assets/img/community.jpeg" alt="Children at JDF Luanch"></div>
+    <div class="slide ph" style="--a:#0a2a6b;--b:#ff7a1a" data-cap="Community Movie showings "><img data-img="assets/img/community-1.jpeg" alt="Safe water for our community"></div>    
+    <div class="slide ph" data-cap="Children at JDF Facilities"><img data-img="assets/img/Daycare/daycare-(10).jpeg" alt="Children at JDF Facilities"></div>
+  </div>
+  <div class="wrap hero-in">
+    <h1>God’s love in action</h1>
+    <p class="kicker">We build <b class="rot" data-words="safe homes,bright schools,clean water,women’s businesses,healthy children">safe homes</b></p>
+    <p>Empowering communities to create safe spaces and sustainable livelihoods for children across Uganda.</p>
+    <div class="actions">
+      <a href="#contact" class="btn btn-orange" data-subject="Making a donation">Support our work</a>
+      <a href="#projects" class="btn btn-ghost">See our projects</a>
+    </div>
+  </div>
+  <div class="wrap ctrl">
+    <span class="cap" aria-live="polite"></span>
+    <div class="dots"></div>
+    <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+    <button class="arrow next" aria-label="Next slide">&#10095;</button>
+  </div>
+</section>
+
+<!-- ============ MISSION / VISION ============ -->
+<section class="mv">
+  <div class="wrap mv-grid">
+    <div><h2>Our mission</h2><p>Empowering communities to create safe spaces and sustainable livelihoods for children.</p></div>
+    <div><h2>Our vision</h2><p>Every child in Uganda enjoying their human rights, exercising their full potential and living their God-given purpose.</p></div>
+  </div>
+</section>
+
+<!-- Scrolling ticker (script.js duplicates the items for a seamless loop) -->
+<div class="ticker" aria-hidden="true"><div>
+  <span>God’s love in action</span><span>Safe homes</span><span>Bright schools</span><span>Clean water</span><span>Women’s businesses</span><span>Every child, every dream</span>
+</div></div>
+
+<!-- ============ OUR STORY: intro + timeline that draws itself as you scroll ============ -->
+<section class="section" id="about">
+  <div class="wrap story">
+    <div class="story-intro">
+      <h2 class="title">Where the idea began</h2>
+      <p>The Jedidiah Foundation idea was conceived in 2001 from the personal experience of our founding director. She saw how hard it is for young mothers in unfortunate situations to raise their children safely and with dignity.</p>
+      <p>Today JDF strengthens the support systems around each child so they can flourish in their own environment and reach their full potential. We serve underserved people all over Uganda, with greater intensity in Wakiso district. JDF is a non-profit based in Kasangati, Wakiso District.</p>
+    </div>
+    <!-- Edit the years. "Add year" marks drives your document did not date. -->
+    <ol class="timeline">
+      <li><b>2001</b><h4>The idea is born</h4><p>Our founding director’s own experience shows the need to support young mothers and their children.</p></li>
+      <li><b>2021</b><h4>JDF registration</h4><p>JDF registers as a non-governamental entity.</p></li>      
+      <li><b>2021</b><h4>Serving the underserved</h4><p>JDF grows as a non-profit in Kasangati, reaching underserved people across Uganda.</p></li>
+      <li><b>2021</b><h4>Where Is My Girl campaign</h4><p>School fees for needy girls who dropped out, and skills for their future.</p></li>
+      <li><b>2024</b><h4>CBO registration</h4><p>JDF registers a CBO and intensifies interventions in Wakiso district.</p></li>      
+      <li><b>2024</b><h4>Shelter drive begins</h4><p>Helping families with children create safe spaces free from abuse.</p></li>
+      <li><b>2025</b><h4>Women’s business support</h4><p>Financial support for struggling women-owned businesses.</p></li>
+      <li><b>2026</b><h4>Climate change &amp; child health drive</h4><p>Community sensitisation, clean-ups and free safe water.</p></li>
+      <li><b>Recently</b><h4>The Stable Schools drive</h4><p>Land acquired in Masooli, with cost-sharing to build schools for under-privileged children.</p></li>
+      <li class="future"><b>July 2027</b><h4>Classroom block target</h4><p>Our first classroom block at Masooli.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ TEAM: founder + two co-founders (photo, name, role) ============ -->
+<section class="section alt" id="team">
+  <div class="wrap">
+    <div class="head"><h2 class="title">The people behind JDF</h2><p>Meet the founders who turned a personal calling into a community movement.</p></div>
+    <div class="team">
+      <figure class="member lead">
+        <div class="ph portrait"><img data-img="assets/img/founder-image.jpeg" alt="Founding Director"></div>
+        <figcaption><h3>Loy Edith Kimuli</h3><p class="role">Founding Director</p><p class="duty">The heart behind the Jedidiah Foundation's vision. She conceived the idea of building a foundation dedicated to supporting vulnerable families, strengthening communities and ensuring every child has the opportunity to grow, learn and thrive in a loving and supportive environment.</p></figcaption>
+      </figure>
+      <figure class="member">
+        <div class="ph portrait"><img data-img="assets/img/cofounder-3.jpeg" alt="Co-founder"></div>
+        <figcaption><h3>Neema Kirabo Allio</h3><p class="role">Co-founder, Program Manager</p><p class="duty">Oversees the planning, coordination, and implementation of JDF projects, ensuring initiatives are effectively managed and aligned with the foundation’s mission of supporting children, families and strengthening communities.</p></figcaption>
+      </figure>
+      <figure class="member">
+        <div class="ph portrait"><img data-img="assets/img/co-founder.jpg" alt="Co-founder"></div>
+        <figcaption><h3>Jedidiah Allio</h3><p class="role">Co-founder, Technological Advancement</p><p class="duty">Brings the foundation's vision to life through technology and digital innovation, managing the online platforms and implementation of new Technologies.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW WE WORK: interactive tabs ============ -->
+<section class="section navy" id="approach">
+  <div class="wrap">
+    <div class="head"><h2 class="title">How we work</h2><p>Six approaches shape everything we do. Pick one to see what it looks like on the ground.</p></div>
+    <div class="tabs">
+      <div class="tablist" role="tablist" aria-label="Our approaches">
+        <button role="tab" aria-selected="true" aria-controls="p0" class="on"><i>I</i>Information</button>
+        <button role="tab" aria-selected="false" aria-controls="p1"><i>S</i>Skills</button>
+        <button role="tab" aria-selected="false" aria-controls="p2"><i>S</i>Services</button>
+        <button role="tab" aria-selected="false" aria-controls="p3"><i>F</i>Facilities</button>
+        <button role="tab" aria-selected="false" aria-controls="p4"><i>C</i>Capital</button>
+        <button role="tab" aria-selected="false" aria-controls="p5"><i>N</i>Networks</button>
+      </div>
+      <div class="panels">
+        <article class="panel on" id="p0" role="tabpanel"><h3>Information for social behaviour change</h3><p>Lasting change starts with what a community knows and believes. We share information that moves attitudes and habits, so families make safer choices for their children.</p><p class="live"><b>In action:</b> the Where Is My Girl campaign urges parents to keep every child in school, and our climate and child health sensitisation helps families protect children from dirty surroundings and unsafe water.</p></article>
+        <article class="panel" id="p1" role="tabpanel"><h3>Building capacity</h3><p>We grow the abilities of people and families, so help becomes independence. Skilled people can protect their children and earn with dignity.</p><p class="live"><b>In action:</b> girls are kept in school and skilled to be empowered for the future, and women running small businesses are supported to keep them going.</p></article>
+        <article class="panel" id="p2" role="tabpanel"><h3>Serving the underserved</h3><p>We go where support is thinnest, with services that meet real needs close to home.</p><p class="live"><b>In action:</b> school fees for needy girls, free safe water for community members, and community clean-ups that make shared spaces safer for children.</p></article>
+        <article class="panel" id="p3" role="tabpanel"><h3>Creating an enabling environment</h3><p>A child flourishes when the place around them is safe. We build and secure the spaces where children can learn and rest.</p><p class="live"><b>In action:</b> a classroom block planned at Masooli, the shelter drive for safe homes, and cleaner, healthier surroundings through our community cleaning.</p></article>
+        <article class="panel" id="p4" role="tabpanel"><h3>Empowering families with start-ups</h3><p>Sustainable livelihoods are half our mission. Financial support helps a family earn steadily, so a child’s safety does not depend on charity.</p><p class="live"><b>In action:</b> financial support for struggling women-owned businesses, so more mothers can feed, shelter and school their children.</p></article>
+        <article class="panel" id="p5" role="tabpanel"><h3>Connecting communities with opportunities</h3><p>No community should work alone. We link families to partners, supporters and opportunities, and share costs so projects last.</p><p class="live"><b>In action:</b> cost-sharing to build The Stable Schools, and partners who make safe water and women’s business support possible.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS: a list; every project has its own layout ============ -->
+<section class="section alt" id="projects">
+  <div class="wrap">
+    <div class="head"><h2 class="title">Our projects</h2><p>Five drives that are changing life for children and families.</p></div>
+    <ul class="plist">
+
+      <!-- 1. Stable Schools: future work, one illustration -->
+      <li class="pitem schools">
+        <div class="ph"><img data-img="assets/img/school-vision.jpeg" alt="Artist’s impression of The Stable Schools"></div>
+        <div class="pbody">
+          <span class="badge future">Future project &middot; target July 2027</span>
+          <h3>The Stable Schools</h3>
+          <p>We are starting to build schools that benefit under-privileged children through cost-sharing. Land is secured in Masooli, where we will build our first classroom block.</p>
+          <p class="cap-note">Image: artist’s illustration of the planned school.</p>
+          <a href="#contact" class="btn btn-outline btn-sm" data-subject="Stable Schools project">Help us build</a>
+        </div>
+      </li>
+
+      <!-- 2. Where Is My Girl: introduction + testimonial with square profile picture -->
+      <li class="pitem girl">
+        <div class="pbody">
+          <span class="badge">Since 2021</span>
+          <h3>Where Is My Girl campaign</h3>
+          <p>Launched in 2021 to keep girls in school and skill them for the future. We pay school fees for needy girls who dropped out, and a social campaign encourages parents to keep their children in school.</p>
+          <a href="#contact" class="btn btn-outline btn-sm" data-subject="Where Is My Girl campaign">Back a girl</a>
+        </div>
+        <figure class="quote">
+          <div class="ph sq avatar"><img data-img="assets/img/help-a-girl-with-school.jpeg" alt="A girl supported by the campaign"></div>
+          <blockquote>"I spent two years out of school after the COVID-19 pandemic affected my guardians' income, making it difficult to afford my education. With support from the Jedidiah Foundation, I was able to return to school, complete my studies and earn my O-Level certificate. I am truly grateful for the opportunity they gave me to continue my education and work towards a brighter future."</blockquote>
+          <figcaption>Solome Bucura (25), supported by Where Is My Girl</figcaption>
+        </figure>
+      </li>
+
+      <!-- 3. Shelter drive: description + mini slideshow (box morphs to each photo's shape) -->
+      <li class="pitem shelter">
+        <div class="mini" data-slider="4500">
+          <div class="slide ph on"><img data-img="assets/img/family-aid-1.jpeg" alt="Shelter drive"></div>
+          <div class="slide ph" style="--a:#7a1d2b;--b:#e5383b"><img data-img="assets/img/family-aid-2.jpeg" alt="Shelter drive"></div>
+          <div class="slide ph" style="--a:#0a2a6b;--b:#ff7a1a"><img data-img="assets/img/family-aid-3.jpeg" alt="Shelter drive"></div>
+          <div class="slide ph" style="--a:#7a1d2b;--b:#e5383b"><img data-img="assets/img/family-aid-4.jpeg" alt="Shelter drive"></div>
+          <button class="arrow prev" aria-label="Previous photo">&#10094;</button>
+          <button class="arrow next" aria-label="Next photo">&#10095;</button>
+          <div class="dots"></div>
+        </div>
+        <div class="pbody">
+          <span class="badge">Safe homes</span>
+          <h3>Shelter drive</h3>
+          <p>JDF helps under-privileged families with children create a space where the children are safe and not exposed to abuse. A safe roof is the first step toward a child learning, growing and thriving.</p>
+          <a href="#contact" class="btn btn-outline btn-sm" data-subject="Shelter drive">Support a family</a>
+        </div>
+      </li>
+
+      <!-- 4. Climate change & child health: three pillars + photo strip -->
+      <li class="pitem climate">
+        <div class="pbody wide">
+          <span class="badge water">Community health</span>
+          <h3>Climate change &amp; healthy community</h3>
+          <p>Dirty surroundings and unsafe water are among the biggest threats to a child’s health, and a changing climate makes both worse. We tackle it with the whole community: raising awareness, cleaning up together and giving free safe water to community members.</p>
+        </div>
+        <ul class="pillars3">
+ 
+          <li><h4>Clean up</h4><p>Community cleaning drives that make shared spaces safer for children.</p></li>
+          <li><h4>Safe water</h4><p>Free safe water for community members.</p></li>
+        </ul>
+        <div class="strip">
+          <div class="ph auto"><img data-img="assets/img/rubbish-disposal-3.jpeg" alt="Community cleaning"></div>
+          <div class="ph auto"><img data-img="assets/img/clean-water-4.jpeg" alt="Awareness session"></div>
+          <div class="ph auto"><img data-img="assets/img/clean-water-2.JPG" alt="Safe water for the community"></div>
+        </div>
+        <a href="#contact" class="btn btn-outline btn-sm" data-subject="Climate &amp; child health project">Support clean water</a>
+      </li>
+
+      <!-- 5. Women's business support: staggered photo pair + checklist -->
+      <li class="pitem women">
+        <div class="duo">
+          <div class="ph auto"><img data-img="assets/img/aid-women-business.jpeg" alt="Women business owner supported by JDF"></div>
+          <!-- <div class="ph auto" style="--a:#7a1d2b;--b:#e5383b"><img data-img="images/women-2" alt="Women entrepreneurs in the community"></div> -->
+        </div>
+        <div class="pbody">
+          <span class="badge biz">Women’s livelihoods</span>
+          <h3>Women’s business support</h3>
+          <p>When a mother’s small business struggles, her children feel it first. We give financial support to struggling women-owned businesses in the community so families can earn steadily and with dignity.</p>
+          <ul class="checks"><li>Financial support for struggling businesses</li><li>Steadier income for the whole family</li><li>Children fed, safe and in school</li></ul>
+          <a href="#contact" class="btn btn-outline btn-sm" data-subject="Women&#39;s business support">Back a business</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ GALLERY (masonry, each photo keeps its own shape; click to enlarge) ============ -->
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="head"><h2 class="title">Community in action</h2><p>JDF in Pictorial.</p></div>
+    <div class="gallery">
+      <div class="ph auto"><img data-img="assets/img/Daycare/launch.jpeg" alt="Community project"></div>
+      <div class="ph auto" style="--a:#7a1d2b;--b:#e5383b"><img data-img="assets/img/Daycare/launch-(7).jpeg" alt="Community project"></div>
+      <div class="ph auto"><img data-img="assets/img/aid-women-business.jpeg" alt="Community project"></div>
+      <div class="ph auto" style="--a:#0a2a6b;--b:#ff7a1a"><img data-img="assets/img/founder-launch.jpeg" alt="Community project"></div>
+      <div class="ph auto"><img data-img="assets/img/Daycare/daycare-(7).jpeg" alt="Community project"></div>
+      <div class="ph auto" style="--a:#7a1d2b;--b:#e5383b"><img data-img="assets/img/Daycare/daycare-(11).jpeg" alt="Community project"></div>
+      <div class="ph auto"><img data-img="assets/img/community-3.jpeg" alt="Community project"></div>      
+      <div class="ph auto" style="--a:#7a1d2b;--b:#e5383b"><img data-img="assets/img/family-aid-1.jpeg" alt="Community project"></div>
+      <div class="ph auto"><img data-img="assets/img/Daycare/daycare-(3).jpeg" alt="Community project"></div>
+      <div class="ph auto" style="--a:#0a2a6b;--b:#ff7a1a"><img data-img="assets/img/Daycare/launch-(2).jpeg" alt="Community project"></div>
+      <div class="ph auto"><img data-img="assets/img/Daycare/launch-(3).jpeg" alt="Community project"></div>
+      <div class="ph auto" style="--a:#7a1d2b;--b:#e5383b"><img data-img="assets/img/Daycare/launch-(10).jpeg" alt="Community project"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALUES ============ -->
+<section class="section navy" id="values">
+  <div class="wrap">
+    <div class="head"><h2 class="title">Six values, one word: GEESII</h2><p>Everything we do is anchored in scripture.</p></div>
+    <div class="values">
+      <article><i>G</i><h3>God-fearing</h3><cite>Psalm 111:10</cite><p>The fear of the Lord is the beginning of wisdom.</p></article>
+      <article><i>E</i><h3>Empathy</h3><cite>Galatians 6:2</cite><p>Carry each other’s burdens.</p></article>
+      <article><i>E</i><h3>Excellence</h3><cite>Ecclesiastes 9:10</cite><p>Whatever your hand finds to do, do it with all your might.</p></article>
+      <article><i>S</i><h3>Stewardship</h3><cite>Colossians 3:23</cite><p>Work at it with all your heart, as working for the Lord.</p></article>
+      <article><i>I</i><h3>Integrity</h3><cite>Proverbs 11:3</cite><p>The integrity of the upright guides them.</p></article>
+      <article><i>I</i><h3>Innovation</h3><cite>Isaiah 43:19</cite><p>See, I am doing a new thing!</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GET INVOLVED (every button leads to Contact) ============ -->
+<section class="section alt" id="involved">
+  <div class="wrap">
+    <div class="head"><h2 class="title">Walk with us</h2><p>To give, call or write to us. Choose how you want to help and we will reach out.</p></div>
+    <div class="involve">
+      <article><h3>Give</h3><p>Donate toward schools, school fees, safe water, shelter or women’s businesses.</p><a href="#contact" class="btn btn-outline btn-sm" data-subject="Making a donation">Get in touch</a></article>
+      <article><h3>Sponsor a child</h3><p>Cover a child’s school costs.</p><a href="#contact" class="btn btn-outline btn-sm" data-subject="Sponsoring a child">Get in touch</a></article>
+      <article><h3>Volunteer</h3><p>Join a clean-up, a campaign or any of our programs.</p><a href="#contact" class="btn btn-outline btn-sm" data-subject="Volunteering">Get in touch</a></article>
+      <article><h3>Partner</h3><p>Churches, companies and groups, build with us.</p><a href="#contact" class="btn btn-outline btn-sm" data-subject="Partnership">Get in touch</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section navy" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2 class="title">Contact us</h2>
+      <p>For donations, call or write to us. We will gladly tell you how your gift is used.</p>
+      <ul class="info">
+        <li><b>Address</b>Jedidiah Foundation<br>Masooli-Kasangati Town Council<br>Wakiso District, Uganda<br>P.O. Box 100506 Kasangati</li>
+        <li><b>Phone</b><a href="tel:+256782710000">+256 782 710 000</a></li>
+        <li><b>Email</b><a href="mailto:jedidiahfoundation.ug@gmail.com">jedidiahfoundation.ug@gmail.com</a></li>
+      </ul>
+    </div>
+    <form class="form" id="form">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <label>I would like to<select name="topic" id="topic">
+        <option>Making a donation</option><option>Sponsoring a child</option><option>Stable Schools project</option><option>Where Is My Girl campaign</option><option>Shelter drive</option><option>Climate &amp; child health project</option><option>Women's business support</option><option>Volunteering</option><option>Partnership</option><option>Ask a question</option></select></label>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn btn-orange" type="submit">Send message</button>
+      <p class="note" id="note" role="status"></p>
+    </form>
+    <!-- Success Confirmation Popup -->
+    <div class="success-popup" id="successPopup">
+        <div class="success-content">
+            <div class="success-icon">✓</div>
+            <h3>Message Sent Successfully!</h3>
+            <p>
+                Thank you for reaching out to Jedidiah Foundation.
+                Your support is appreciated and we will get back
+                to you as soon as possible.
+            </p>
+            <button type="button" class="btn btn-orange" id="closePopup">
+                Close
+            </button>
+        </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <strong>Jedidiah Foundation &middot; God’s love in action</strong>
+    <span>&copy; <span id="year"></span> Jedidiah Foundation, Kasangati, Uganda</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
