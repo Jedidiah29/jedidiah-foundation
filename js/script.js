@@ -164,7 +164,7 @@
     const io = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
     }), { threshold: .12 });
-    $$('.head,.story-intro,.timeline li,.member,.tablist,.panels,.pitem,.values article,.involve article,.gallery .ph,#contact .two>*').forEach(el => {
+    $$('.head,.story-intro,.timeline li,.founder-card,.member,.tablist,.panels,.pitem,.values article,.involve article,.gallery .ph,#contact .two>:not(.success-popup)').forEach(el => {
       el.classList.add('rv');
       el.style.setProperty('--d', ([...el.parentNode.children].indexOf(el) % 4) * 90 + 'ms');
       io.observe(el);
@@ -252,6 +252,15 @@
     lx = null;
   });
 
+    const topic = $('#topic');
+  $$('[data-subject]').forEach(el => el.addEventListener('click', () => {
+    const opt = [...topic.options].find(o => o.text === el.dataset.subject);
+    if (opt) topic.value = opt.value;
+  }));
+  
+
+ 
+ 
   /* ---------- 11. Contact: preselect topic + send by email ----------
      Buttons with data-subject="..." fill the "I would like to" menu, then the
      link scrolls to #contact. The form opens the visitor's email app (swap in
@@ -297,4 +306,5 @@
           successPopup.classList.remove('active');
       }
   });
+  $('#year').textContent = new Date().getFullYear();
 })();
